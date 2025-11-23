@@ -1,0 +1,102 @@
+/* Register Specific Styles */
+.form-card {
+  max-width: 500px;
+}
+
+.header-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.profile-icon {
+  font-size: 3rem;
+  color: #7c3aed;
+}
+
+.form-title {
+  font-size: 1.8rem;
+  line-height: 1.2;
+}
+
+.form-description {
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+.step-indicator {
+  background: #f3f4f6;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+.form-input {
+  padding: 0.75rem 1rem 0.75rem 3rem;
+  font-size: 0.9rem;
+}
+
+/* Upload Section */
+.upload-section {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.profile-preview {
+  margin-bottom: 1.5rem;
+}
+
+.avatar-placeholder {
+  width: 150px;
+  height: 150px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-icon {
+  font-size: 4rem;
+  color: #9ca3af;
+}
+
+.upload-label {
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 1rem;
+}
+
+.file-input-wrapper {
+  position: relative;
+}
+
+#file-upload {
+  display: none;
+}
+
+.file-input-label {
+  display: block;
+  padding: 0.75rem 1.5rem;
+  background: white;
+  border: 2px dashed #d1d5db;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  color: #6b7280;
+}
+
+.file-input-label:hover {
+  border-color: #a855f7;
+  color: #a855f7;
+}
